@@ -1,0 +1,14 @@
+suite,test_name,status,duration_sec
+login,test_valid_login,pass,1.2
+login,test_wrong_password,pass,0.9
+login,test_locked_account,fail,3.5
+login,test_password_reset,pass,2.1
+search,test_search_by_name,pass,0.7
+search,test_search_no_results,pass,0.5
+search,test_search_special_chars,fail,1.8
+checkout,test_add_to_cart,pass,1.1
+checkout,test_apply_coupon,fail,2.4
+checkout,test_pay_by_card,fail,4.0
+checkout,test_order_confirmation,skip,0.0
+profile,test_update_email,pass,0.6
+profile,test_upload_avatar,pass,1.9
